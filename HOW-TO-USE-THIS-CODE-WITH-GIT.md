@@ -17,6 +17,7 @@ If you want to update your local repository with the clean latest version on rem
 > git pull
 
 # FOR CONTRIBUTORS: 
+**NOTE:** Contributors can only be added by the author. 
 
 ## Start a new development line
 If you wish to modify the code or add a functionality to the project, you can create a branch. This is very useful when multiple contributors work on the same project. Branches allow us to separate the project development into different and independent processes, away from the main development line called _master_. This way, you can be modifying and testing some new functionality in an isolated manner, such that you cannot break the main core of the project or interfere with anyone working from some other branch. 
@@ -63,13 +64,5 @@ If you want to delete a branch:
 
 Once you are very happy with your new functionality and think that it might indeed benefit the structure of the project, you can merge your branch with the main line of the code. 
 
-**NOTE:** that this will not be automatically updated to the main repository _master_ unless the original author (here _estaremp_) accepts the changes. For that you first need to create a pull request to discuss the merge. So please, make sure you your modifications well documented. 
-
-To merge your branch with the main one:
-
-> git checkout master
-
-> git merge origin/_name_of_your_branch
-
-> git pust origin master
+**NOTE:** this will not be automatically updated to the main repository _master_ unless the original author (here _estaremp_) accepts the changes. For that you first need to create a pull request to discuss the merge. So please, make sure your modifications are well tested and documented. 
 
