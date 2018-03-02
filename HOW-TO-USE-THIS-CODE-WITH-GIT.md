@@ -19,7 +19,12 @@ If you want to update your local repository with the clean latest version on rem
 > git pull
 
 # FOR CONTRIBUTORS: 
-**NOTE:** Contributors can only be added by the author. In order to be added as a contributor you can also do a pull request (see https://www.digitalocean.com/community/tutorials/how-to-create-a-pull-request-on-github#create-pull-request)
+**NOTE:** In order to contribute you have to do a pull request (see https://www.digitalocean.com/community/tutorials/how-to-create-a-pull-request-on-github#create-pull-request).
+
+## Fork
+You will first need to fork
+
+![](http://assets.digitalocean.com/articles/eng_python/PullRequest/GitHubRepo.gif)
 
 ## Start a new development line
 If you wish to modify the code or add a functionality to the project, you can create a branch. This is very useful when multiple contributors work on the same project. Branches allow us to separate the project development into different and independent processes, away from the main development line called _master_. This way, you can be modifying and testing some new functionality in an isolated manner, such that you cannot break the main core of the project or interfere with anyone working from some other branch. 
