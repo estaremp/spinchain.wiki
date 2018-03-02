@@ -1,3 +1,6 @@
+Brief documentation on this code is classified by different topics in several pages.
+Make sure you read the _How_To_Run_ page in order to find the installation requirements. 
+
 # Structure of this project
 * Generation of coupling scheme 
     * Uniform
