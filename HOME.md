@@ -1,7 +1,7 @@
 
 ***
 Brief documentation on this project classified as pages.
-Make sure you read the [_How_To_Run_](https://github.com/estaremp/spinchain/wiki/2.-How-To-Run) page in order to find the installation requirements. 
+Make sure you read the [_How To Run_](https://github.com/estaremp/spinchain/wiki/2.-How-To-Run) page in order to find the installation requirements. 
 
 # Structure of this project
 * Generation of coupling scheme 
