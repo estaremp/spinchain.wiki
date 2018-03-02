@@ -1,4 +1,4 @@
-**NOTE:** this is not intended to be a complete guide of _git_, just a bunch of very basic lines in order to use the code. There are many other options and functionalities. For a comprehensive guide see: https://www.tutorialspoint.com/git/index.htm
+**NOTE:** this is by no means intended to be a complete guide on _git_, just a bunch of very basic lines in order to use the code. There are many other options and functionalities. For a comprehensive guide see: https://www.tutorialspoint.com/git/index.htm
 
 # Download the repository
 In order to download a clean last version from the repository you have two options:
