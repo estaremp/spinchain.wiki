@@ -9,7 +9,7 @@ In order to download a clean last version from the repository you have two optio
 Once it is in your local computer you can already set the desired parameters (in PARAMETERS.f90) and start running your calculations.
 
 # Update by overwriting
-**NOTE:** this is dangerous as it will delete all your modifications you have done on your local version of the code and overwrite it with the version on the repository. 
+**NOTE:** this is dangerous as it will delete all the modifications you have done on your local version of the code and overwrite them with the version on the repository. 
 
 If you want to update your local repository with the clean latest version on remote type:
 > git reset --hard HEAD
