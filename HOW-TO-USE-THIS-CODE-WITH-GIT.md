@@ -46,7 +46,7 @@ Then once we are sure we want to accept the changes we can commit them:
 
 No you are ready to push your branch to the repository. 
 
-> git push origin _name_of_your_branch
+> git push origin _name_of_your_branch_
 
 You now have it saved both in your local directory and the remote repository. You can retrieve the version from your branch by doing a pull request:
 
@@ -58,7 +58,7 @@ If you want to delete a branch:
 
 > git checkout master
 
-> git branch -D _name_of_your_branc
+> git branch -D _name_of_your_branch_
 
 ## Move changes to the main development line
 
