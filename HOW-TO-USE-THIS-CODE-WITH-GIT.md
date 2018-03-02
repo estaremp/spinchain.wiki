@@ -57,7 +57,11 @@ If you want to delete a branch:
 
 # Move changes to the main development line
 
-Once you are very happy with your new functionality and think that it might indeed benefit the structure of the project, you can merge your branch with the main line of the code. Please note that this will not be automatically updated to the main repository _master_ unless the original author (here _estaremp_) accepts the changes. This is called a pull request. So please, make sure you comment all your changes and include a README file with a little explanation of what is new. To merge your branch with the main one:
+Once you are very happy with your new functionality and think that it might indeed benefit the structure of the project, you can merge your branch with the main line of the code. 
+
+**NOTE:** that this will not be automatically updated to the main repository _master_ unless the original author (here _estaremp_) accepts the changes. This is called a pull request. So please, make sure you comment all your changes and include a README file with a little explanation of what is new. 
+
+To merge your branch with the main one:
 
 > git checkout master
 
