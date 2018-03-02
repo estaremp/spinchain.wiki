@@ -1,5 +1,7 @@
 **NOTE:** this is by no means intended to be a complete guide on _git_, just a bunch of very basic lines put together in order to facilitate the use of this code. There are many other options and functionalities. For a comprehensive guide see: https://www.tutorialspoint.com/git/index.htm
 
+# General Usage
+
 ##  Download the repository
 In order to download a clean last version from the repository you have two options:
 1. Open your terminal and type 
