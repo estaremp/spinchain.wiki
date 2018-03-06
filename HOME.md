@@ -13,8 +13,8 @@ Make sure you read the [_How To Run_](https://github.com/estaremp/spinchain/wiki
     * Star networks
     * Lattices **(TBI)**
 * Adding errors
-    * Diagonal random disorder **(TBI)**
-    * Off diagonal random disorder **(TBI)**
+    * Diagonal random disorder 
+    * Off diagonal random disorder 
     * Injection time delays **(TBI)**
 * Diagonalization of the Hamiltonian
     * Eigenvectors and Eigenenergies
