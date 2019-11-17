@@ -23,6 +23,6 @@ Make sure you read the [_How To Run_](https://github.com/estaremp/spinchain/wiki
     * Fidelity
     * Site occupation probabilities
 * Entanglement 
-    * EOF **(TBI)**
+    * EOF 
     * Entropy **(TBI)**
 
